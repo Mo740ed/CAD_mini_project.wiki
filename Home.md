@@ -52,3 +52,31 @@ Win = 1: There is a winner, finish the game, and need to reset the game before p
 
 Let's start in a step-by-step tutorial in quartus ii.
 
+
+<img width="630" alt="1" src="https://user-images.githubusercontent.com/87338246/126339615-73f0f833-1534-41c4-963b-be7ce97d7c2a.PNG">
+
+<img width="553" alt="2" src="https://user-images.githubusercontent.com/87338246/126340051-19ef9cc9-740c-471a-999b-8df4df75b40c.PNG">
+<img width="550" alt="3" src="https://user-images.githubusercontent.com/87338246/126340069-11a5a0f3-2023-4afb-88bb-c7aa07867cf8.PNG">
+<img width="368" alt="4" src="https://user-images.githubusercontent.com/87338246/126340093-6cee164b-f81c-4f04-bebc-5f870a0c70a3.PNG">
+<img width="569" alt="5" src="https://user-images.githubusercontent.com/87338246/126340113-ad4dc546-af55-47b5-b76a-e1fef5de55b7.PNG">
+<img width="420" alt="6" src="https://user-images.githubusercontent.com/87338246/126340134-3ee79c21-c4a1-4abe-b810-e75608b2eafe.PNG">
+<img width="363" alt="7" src="https://user-images.githubusercontent.com/87338246/126340141-87bfee7d-33a8-4cfb-890b-9dd546e97c7f.PNG">
+<img width="386" alt="8" src="https://user-images.githubusercontent.com/87338246/126340156-1ba69266-1ab9-429a-a8b6-ce0b27a0ac0b.PNG">
+<img width="190" alt="9" src="https://user-images.githubusercontent.com/87338246/126340175-400c810f-98c0-4b8b-a699-b7a7761b044a.PNG">
+<img width="337" alt="10" src="https://user-images.githubusercontent.com/87338246/126340184-cd54c023-7479-4e1b-91dc-71dfdceba26c.PNG">
+<img width="337" alt="10" src="https://user-images.githubusercontent.com/87338246/126340199-9583f2ab-d9c4-4774-b7dd-549c21158a4d.PNG">
+<img width="960" alt="12" src="https://user-images.githubusercontent.com/87338246/126340232-2a87bf66-d637-4e24-a4ba-02c18605b479.PNG">
+<img width="325" alt="13" src="https://user-images.githubusercontent.com/87338246/126340325-ba8ddbdf-7e7d-4de5-bc3d-e434c417fa44.PNG">
+<img width="960" alt="14" src="https://user-images.githubusercontent.com/87338246/126340368-42c50292-35de-482b-9266-957a44e42a87.PNG">
+<img width="404" alt="15" src="https://user-images.githubusercontent.com/87338246/126340423-193ac0cf-f5bb-4ce9-b828-40915b651bc1.PNG">
+<img width="632" alt="16" src="https://user-images.githubusercontent.com/87338246/126340476-0d631a3f-0ee9-4938-b274-7011166343cf.PNG">
+<img width="512" alt="17" src="https://user-images.githubusercontent.com/87338246/126340501-3ebc2f64-d5f1-4aa1-93b5-253b9b5c070b.PNG">
+<img width="430" alt="18" src="https://user-images.githubusercontent.com/87338246/126340528-6701a536-c48e-4e14-9977-ab5799cea8c1.PNG">
+<img width="380" alt="19" src="https://user-images.githubusercontent.com/87338246/126340549-19ce7962-77ec-466f-a7b4-d94c5bf8dbe8.PNG">
+<img width="55" alt="20" src="https://user-images.githubusercontent.com/87338246/126340573-38b01c88-571c-40e3-b758-6565ba5d4208.PNG">
+<img width="344" alt="21" src="https://user-images.githubusercontent.com/87338246/126340594-cc909092-ec51-408a-ae0f-3a762fd5a53e.PNG">
+<img width="348" alt="22" src="https://user-images.githubusercontent.com/87338246/126340629-8874b3f7-376c-4816-9154-f949404d21c4.PNG">
+<img width="513" alt="23" src="https://user-images.githubusercontent.com/87338246/126340667-d0b6ce5b-d7ac-445a-9c96-28f5bdf98a35.PNG">
+
+
+
